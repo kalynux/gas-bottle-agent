@@ -6,7 +6,7 @@ interface AppInfo {
 
 // Initialize the appInfo object with type annotation
 const appInfo: AppInfo = {
-    name: 'Ola Gas',
+    name: 'HapiGas',
     version: '1.0.0',
 };
 

@@ -5,10 +5,10 @@ import { useUser } from '@/contexts/UserContext';
 import { Button } from '@/components/ui/button';
 import appInfo from '@/config/appInfo';
 import { AuthModal } from './AuthModal';
-import {
+import {              
     DropdownMenu,
     DropdownMenuContent,
-    DropdownMenuItem,
+    DropdownMenuItem,    
     DropdownMenuTrigger,
 } from './ui/dropdown-menu';
 import { ChevronDown, Info, MoonIcon, SunIcon } from 'lucide-react';
