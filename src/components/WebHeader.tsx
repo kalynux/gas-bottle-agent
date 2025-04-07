@@ -40,7 +40,7 @@ export default function WebHeader({ className = '' }: WebHeaderProps) {
                         onClick={toggleTheme}
                         variant={theme === 'light' ? 'secondary' : 'outline'}
                         className="w-fit justify-start mr-2"
-                    >
+                    > 
                         {theme === 'light' ? (
                             <MoonIcon className="h-5 w-5" />
                         ) : (
@@ -51,7 +51,7 @@ export default function WebHeader({ className = '' }: WebHeaderProps) {
                         <div className="flex items-center space-x-4">
                             <span className="text-sm text-nowrap text-muted-foreground hidden sm:inline">
                                 Welcome, {user.name}
-                            </span>
+                            </span> 
                             <DropdownMenu>
                                 <DropdownMenuTrigger asChild>
                                     <Button variant="outline" className="h-8 w-8 p-0">

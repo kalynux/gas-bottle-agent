@@ -2,7 +2,7 @@ import React, { createContext, useState, useContext } from 'react';
 
 const userData: User = {
     id: 'user123',
-    name: 'John Doe',
+    name: 'HG-AGENT',
     address: '123 Main St',
     addressDescription: 'Around the house',
     phone1: '123-456-7890',
