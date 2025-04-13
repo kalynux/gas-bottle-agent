@@ -440,7 +440,7 @@ export default function Dashboard() {
                 <Button onClick={() => handleRejectOrder(selectedOrder.id)} variant="destructive">
                   Reject Order
                 </Button>
-                <Button onClick={() => handleAcceptOrder(selectedOrder.id)}>
+                <Button onClick={() => handleAcceptOrder(selectedOrder.id)} size={'customSize_Accept'} >
                   Accept Order
                 </Button>
               </>

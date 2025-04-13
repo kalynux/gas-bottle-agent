@@ -9,16 +9,22 @@ const badgeVariants = cva(
         variants: {
             variant: {
                 default:
-                    'border-transparent bg-primary text-primary-foreground shadow hover:bg-primary/80',
+                    'border-transparent bg-primary text-primary-foreground shadow hover:bg-primary/80  h-9 px-7 py-4',// New Added Size
                 secondary:
-                    'border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80',
+                    'border-transparent bg-secondary text-secondary-foreground hover:bg-secondary/80  h-9 px-7 py-4', // New
+
                 destructive:
-                    'border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80',
+                    'border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80  h-9 px-7 py-4',
                 outline: 'text-foreground',
-                success: 'border-transparent bg-green-500 text-white hover:bg-green-600',
-                warning: 'border-transparent bg-yellow-500 text-white hover:bg-yellow-600',
-                info: 'border-transparent bg-gray-500 text-white hover:bg-gray-600',
+                success: 'border-transparent bg-green-500 text-white hover:bg-green-600   h-9 px-7 py-4',
+                warning: 'border-transparent bg-yellow-500 text-white hover:bg-yellow-600  h-9 px-7 py-4',
+                info: 'border-transparent bg-gray-500 text-white hover:bg-gray-600  h-9 px-7 py-4',
+             
+                orderCardStyle : 'border-transparent bg-primary text-primary-foreground shadow hover:bg-primary/80  h-4 px-3 py-2.5',
             },
+            // size: {
+            //     default: 'h-20 px-8 py-4', NOT WORKING
+            // },
         },
         defaultVariants: {
             variant: 'default',
